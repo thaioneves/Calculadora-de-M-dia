@@ -10,6 +10,7 @@ background:#f4f4f4;
 min-height:100vh;
 display:flex;
 flex-direction:column;
+}
  
 header{
 background:#0c2c3b;
